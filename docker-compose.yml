@@ -1,0 +1,12 @@
+services:
+  lazy-k:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: lazy-k-dev
+    container_name: lazy-k
+    volumes:
+      - .:/workspace
+    stdin_open: true
+    tty: true
+    working_dir: /workspace
